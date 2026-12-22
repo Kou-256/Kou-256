@@ -1,10 +1,7 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B30A8,50:55519B,100:4F9090&height=180&section=header&text=Kou%20Hashizume&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Phosphor%20Materials%20%7C%20Bayesian%20Optimization%20%7C%20Windows%20and%20Web%20Apps&descAlignY=52&descSize=18" width="100%" alt="Kou Hashizume" />
-
-<a href="https://github.com/Kou-256?tab=repositories"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Phosphor+materials+%C3%97+Bayesian+optimization;Local-first+AI+apps+for+Windows;Web+tools+for+the+research+lab" alt="Phosphor materials × Bayesian optimization / Local-first AI apps for Windows / Web tools for the research lab" /></a>
-
-</div>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg" />
+  <img src="assets/hero.svg" width="100%" alt="Kou Hashizume. Phosphor materials × Bayesian optimization" />
+</picture>
 
 ## About Me
 
@@ -27,27 +24,14 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-14161D?style=for-the-badge&logo=python&logoColor=FF6A45)
+![C#](https://img.shields.io/badge/C%23-14161D?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-14161D?style=for-the-badge&logo=typescript&logoColor=FF6A45)
+![JavaScript](https://img.shields.io/badge/JavaScript-14161D?style=for-the-badge&logo=javascript&logoColor=FF6A45)
 
-![BoTorch](https://img.shields.io/badge/BoTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-</div>
-
-## Contributions
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kou-256/Kou-256/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Kou-256/Kou-256/output/snake.svg" alt="GitHub contribution graph" />
-</picture>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B30A8,50:55519B,100:4F9090&height=100&section=footer" width="100%" alt="" />
+![BoTorch](https://img.shields.io/badge/BoTorch-14161D?style=for-the-badge&logo=pytorch&logoColor=FF6A45)
+![.NET](https://img.shields.io/badge/.NET-14161D?style=for-the-badge&logo=dotnet&logoColor=FF6A45)
+![Next.js](https://img.shields.io/badge/Next.js-14161D?style=for-the-badge&logo=nextdotjs&logoColor=FF6A45)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-14161D?style=for-the-badge&logo=cloudflare&logoColor=FF6A45)
 
 </div>
