@@ -24,14 +24,15 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-14161D?style=for-the-badge&logo=python&logoColor=FF6A45)
-![C#](https://img.shields.io/badge/C%23-14161D?style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-14161D?style=for-the-badge&logo=typescript&logoColor=FF6A45)
-![JavaScript](https://img.shields.io/badge/JavaScript-14161D?style=for-the-badge&logo=javascript&logoColor=FF6A45)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-![BoTorch](https://img.shields.io/badge/BoTorch-14161D?style=for-the-badge&logo=pytorch&logoColor=FF6A45)
-![.NET](https://img.shields.io/badge/.NET-14161D?style=for-the-badge&logo=dotnet&logoColor=FF6A45)
-![Next.js](https://img.shields.io/badge/Next.js-14161D?style=for-the-badge&logo=nextdotjs&logoColor=FF6A45)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-14161D?style=for-the-badge&logo=cloudflare&logoColor=FF6A45)
+![BoTorch](https://img.shields.io/badge/BoTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 </div>
