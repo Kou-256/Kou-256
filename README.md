@@ -6,7 +6,7 @@
 ## About Me
 
 長岡技術科学大学の大学院生です。電気電子工学を専攻し、ベイズ最適化を使った蛍光体材料の研究をしています。<br />
-研究や講義で必要になった道具を、WindowsアプリやWebアプリとして作り、公開しています。
+研究や講義で役に立ちそうなツールを、WindowsアプリやWebアプリとして作り、公開しています。
 
 *Electrical engineering graduate student at Nagaoka University of Technology, Japan. I study phosphor materials with Bayesian optimization, and build the tools I need along the way.*
 
